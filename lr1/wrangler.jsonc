@@ -1,0 +1,12 @@
+{
+	"name": "lr1-epidemiology",
+	"main": "src/index.js",
+	"compatibility_date": "2026-09-01",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "lr1-db",
+			"database_id": "a1fe823c-85e9-4769-8f25-c9d832d15090"
+		}
+	]
+}
