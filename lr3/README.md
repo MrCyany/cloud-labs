@@ -2,7 +2,7 @@
 
 Варіант 21, епідеміологічний нагляд · контейнер на Render Free · SQLite · Firebase Authentication і Remote Config · JavaScript
 
-**Адреса сервісу Render:** буде після розгортання
+**Адреса сервісу Render:** https://lr3-epidemiology.onrender.com
 **Worker з ЛР2 для порівняння:** https://lr1-epidemiology.mrcyany.workers.dev
 
 Код API (`src/`), маршрути й модель доступу «власник + модератор» ті самі, що в ЛР2: таблиця маршрутів у `../lr2/README.md`.
