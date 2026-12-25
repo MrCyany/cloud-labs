@@ -1,0 +1,12 @@
+{
+  "name": "lr1-epidemiology",  // Worker і адреса ті самі, що в ЛР1
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-01",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "lr1-db", "database_id": "a1fe823c-85e9-4769-8f25-c9d832d15090" }
+  ],
+  // Статичні файли з теки public: GET /login віддає public/login.html без коду Worker.
+  "assets": { "directory": "./public" },
+  // apiKey вебзастосунку Firebase: ідентифікатор, а не секрет; з ним Firebase перевіряє ID token.
+  "vars": { "FIREBASE_API_KEY": "AIzaSyCA75m3a9b05K90FND5ZPJl0ZLW5SEkFHs" }
+}
